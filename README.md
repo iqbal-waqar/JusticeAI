@@ -90,7 +90,7 @@ Evaluated with [Ragas](https://github.com/explodinggradients/ragas) on 20 questi
 | Answer relevancy | 0.82 |
 | Not-covered question handled honestly | pass |
 
-Average answer time 21.7 s including the relevance gate and verification. Separately, **71 system test cases** covering sign-up, roles, the vault, billing, notifications, auto-fill against the live court portals and the summariser were run on real data; all met their expected results. Method, per-question scores and limits are in Chapter 6 of the [report](docs/Justice_AI_Report.pdf).
+Separately, **71 system test cases** covering sign-up, roles, the vault, billing, notifications, auto-fill against the live court portals and the summariser were run on real data; all met their expected results. Method, per-question scores and limits are in Chapter 6 of the [report](docs/Justice_AI_Report.pdf).
 
 <img src="docs/screenshots/client-portal.jpg" alt="Client portal showing a shared case, hearings and approved fees" width="800">
 
@@ -112,7 +112,7 @@ The backend is layered: routes validate requests, interactors hold the business 
 ## About
 
 Final-year project, BS Computer Science, COMSATS University Islamabad (Sahiwal campus), 2023–2027.
-**Waqar Iqbal** and **Ali Haroon**, supervised by Dr. Yawar Abbas Abid and Dr. Inaam-Ul-Haq.
+**Waqar Iqbal**, supervised by Dr. Yawar Abbas Abid and Dr. Inaam-Ul-Haq.
 
 The full report — requirements, design, implementation, testing and evaluation — is in [`docs/Justice_AI_Report.pdf`](docs/Justice_AI_Report.pdf).
 
